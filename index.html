@@ -641,30 +641,6 @@ footer {
       </p>
     </div>
 
-    <form id="formPendaftaran" class="reveal">
-      <h2>Form Pendaftaran</h2>
-
-      <input type="text" placeholder="Nama Lengkap" required>
-
-      <input type="text" placeholder="Asal Sekolah" required>
-
-      <input type="email" placeholder="Alamat Email" required>
-
-      <select required>
-        <option value="">Pilih Jurusan</option>
-        <option>Teknik Komputer dan Jaringan</option>
-      </select>
-
-      <textarea placeholder="Pesan atau pertanyaan"></textarea>
-
-      <button type="submit" class="btn">Kirim Pendaftaran</button>
-
-      <div id="message">
-        Terima kasih! Formulir berhasil divalidasi.
-        Silakan hubungi pihak sekolah untuk proses selanjutnya.
-      </div>
-    </form>
-
   </div>
 </section>
 
@@ -753,17 +729,6 @@ const counterObserver = new IntersectionObserver(entries => {
 
 document.querySelectorAll(".counter").forEach(el => {
   counterObserver.observe(el);
-});
-
-
-// FORM PENDAFTARAN
-document.getElementById("formPendaftaran").addEventListener("submit", function(e) {
-  e.preventDefault();
-
-  if (!this.reportValidity()) return;
-
-  document.getElementById("message").style.display = "block";
-  this.reset();
 });
 
 
